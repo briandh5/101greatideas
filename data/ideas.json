@@ -196,12 +196,13 @@
     "numero": 15,
     "nombre": "Bocina",
     "resumen": "Interfaz mobile-first para crear stickers con sonido para WhatsApp: graba un video, elige uno de tu galería o busca un GIF en GIPHY, súbele un MP3 de tu celular y elige el tramo exacto sobre la onda; dale forma con borde troquelado, zoom y texto, y expórtalo como MP4 de 512 × 512 con su audio, listo para crear el sticker dentro de WhatsApp.",
-    "estado": "En construcción",
+    "estado": "Publicada",
     "stack": "React 19 · Vite · Tailwind · Framer Motion · Web Audio · MediaRecorder · GIPHY API",
     "creada": "2026-11-29",
     "en": {
       "resumen": "Mobile-first tool to make WhatsApp stickers with sound: record a video, pick one from your gallery or search GIPHY, add an MP3 from your phone and pick the exact slice on its waveform; shape it with a die-cut border, zoom and caption, then export a 512 × 512 MP4 with audio, ready to turn into a sticker inside WhatsApp."
     },
-    "repo": "https://github.com/briandh5/stickersconsonido"
+    "repo": "https://github.com/briandh5/stickersconsonido",
+    "enVivo": "https://stickersconsonido.vercel.app/"
   }
 ]
