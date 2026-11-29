@@ -191,5 +191,17 @@
       "resumen": "Web app to sell an event drink bar's packages: a 1.5 s animated intro, swipeable cards for the 8 real packages, a drink filter that recommends a package or combo, a quote calculator by number of cups, a calendar of available days with WhatsApp booking, and an /admin page to block paid days."
     },
     "repo": "https://github.com/briandh5/colordrinksbar"
+  },
+  {
+    "numero": 15,
+    "nombre": "Bocina",
+    "resumen": "Interfaz mobile-first para crear stickers con sonido para WhatsApp: graba un video, elige uno de tu galería o busca un GIF en GIPHY, súbele un MP3 de tu celular y elige el tramo exacto sobre la onda; dale forma con borde troquelado, zoom y texto, y expórtalo como MP4 de 512 × 512 con su audio, listo para crear el sticker dentro de WhatsApp.",
+    "estado": "En construcción",
+    "stack": "React 19 · Vite · Tailwind · Framer Motion · Web Audio · MediaRecorder · GIPHY API",
+    "creada": "2026-11-29",
+    "en": {
+      "resumen": "Mobile-first tool to make WhatsApp stickers with sound: record a video, pick one from your gallery or search GIPHY, add an MP3 from your phone and pick the exact slice on its waveform; shape it with a die-cut border, zoom and caption, then export a 512 × 512 MP4 with audio, ready to turn into a sticker inside WhatsApp."
+    },
+    "repo": "https://github.com/briandh5/stickersconsonido"
   }
 ]
